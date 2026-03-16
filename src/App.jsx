@@ -1,7 +1,15 @@
+import { Route, Routes } from "react-router"
+import { Home } from "./components/Main/Pages/Home"
+
 function App() {
     return (
         <>
-            <h1 class="text-3xl font-bold underline">Hello world!</h1>{" "}
+            <Routes>
+                <Route
+                    path="/"
+                    element={<Home />}
+                />
+            </Routes>
         </>
     )
 }
