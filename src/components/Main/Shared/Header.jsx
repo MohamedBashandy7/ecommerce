@@ -18,7 +18,7 @@ export function MainHeader() {
 
     return (
         <header className="flex justify-between items-center py-[30px] px-[80px] bg-[#E3E6F3] shadow-[0_5px_15px_rgba(0,0,0,0.06)] z-[999] sticky top-0 left-0 max-[477px]:px-[30px]">
-            <Link index>
+            <Link to="/">
                 <img
                     src="/imgs/logo.png"
                     className="logo"
