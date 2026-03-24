@@ -6,6 +6,8 @@ import Banner from "./Banner"
 import Product2 from "./Product2"
 import SmallBanner from "./SmallBanner"
 import Banner2 from "./Banner2"
+import NewsLetter from "./NewsLetter"
+import Footer from "../../Shared/Footer"
 
 export function Home() {
     return (
@@ -18,6 +20,8 @@ export function Home() {
             <Product2 />
             <SmallBanner />
             <Banner2 />
+            <NewsLetter />
+            <Footer />
         </>
     )
 }
