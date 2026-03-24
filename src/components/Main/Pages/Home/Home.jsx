@@ -4,6 +4,7 @@ import Features from "./Feature"
 import Products from "./Products"
 import Banner from "./Banner"
 import Product2 from "./Product2"
+import SmallBanner from "./SmallBanner"
 
 export function Home() {
     return (
@@ -14,6 +15,7 @@ export function Home() {
             <Products />
             <Banner />
             <Product2 />
+            <SmallBanner />
         </>
     )
 }
