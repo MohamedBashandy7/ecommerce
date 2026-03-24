@@ -15,7 +15,7 @@ export default function SmallBanner() {
                 </button>
             </div>
 
-            <div className="flex flex-col justify-center items-start bg-[url('/imgs/banner/b10.jpg')] min-w-[580px] h-[50vh] bg-cover bg-center p-[30px] mt-[20px]">
+            <div className="flex flex-col justify-center items-start bg-[url('/imgs/banner/b10.jpg')] min-w-[580px] h-[50vh] bg-cover bg-center p-[30px]">
                 <h4 className="text-white text-[20px] font-[300]">spring/summer</h4>
 
                 <h2 className="text-white text-[28px] font-[800]">upcomming season</h2>
