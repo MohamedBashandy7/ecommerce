@@ -17,7 +17,7 @@ export function MainHeader() {
     ]
 
     return (
-        <header className="flex justify-between items-center py-[30px] px-[80px] bg-[#E3E6F3] shadow-[0_5px_15px_rgba(0,0,0,0.06)] z-[999] sticky top-0 left-0 max-[477px]:px-[30px]">
+        <header className="flex justify-between items-center py-[35px] px-[120px] bg-[#E3E6F3] shadow-[0_5px_15px_rgba(0,0,0,0.06)] z-[999] sticky top-0 left-0 max-[477px]:px-[30px]">
             <Link to="/">
                 <img
                     src="/imgs/logo.png"
@@ -44,7 +44,7 @@ export function MainHeader() {
                             <Link
                                 to={to}
                                 onClick={closeMenu}
-                                className={`no-underline text-[22px] font-[600] leading-none tracking-[0.015em] transition-[color] duration-[30ms] ease-linear relative group
+                                className={`no-underline text-[22px] font-[700] leading-none tracking-[0.015em] transition-[color] duration-[30ms] ease-linear relative group
                                     ${location.pathname === to ? "text-[#088178]" : "text-[#1a1a1a] hover:text-[#088178]"}`}>
                                 {label}
                                 <span
